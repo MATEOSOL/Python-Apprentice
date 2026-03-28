@@ -18,15 +18,22 @@ tina = turtle.Turtle()                  # Create a turtle named tina
 # Use tina.begin_fill(), tina.end_fill(), and tina.fillcolor() to fill in the shapes
 
 tina.begin_fill()
-tina.fillcolor("yellow")
-tina.circle(100)
+tina.fillcolor("blue")
+tina.circle(10)
 tina.end_fill()
 
 tina.goto(-200, 200)
 
 tina.begin_fill()
-tina.fillcolor("blue")
+tina.fillcolor("yellow")
 tina.circle(50)
+tina.end_fill()
+
+tina.goto(-100, 100)
+
+tina.begin_fill()
+tina.fillcolor("red")
+tina.circle(20)
 tina.end_fill()
 
 turtle.exitonclick()                    # Close the window when we click on it
