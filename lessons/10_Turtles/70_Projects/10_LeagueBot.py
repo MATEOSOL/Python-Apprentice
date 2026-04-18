@@ -13,8 +13,26 @@ import turtle as turtle
 
 screen = turtle.Screen()
 screen.setup(width=600, height=600)
-screen.bgcolor('white')
+screen.bgcolor('wheat') 
 
 t = turtle.Turtle()
 
-... # Your Code Here
+def set_turtle_image(turtle, image_name):
+    
+
+    from pathlib import Path
+    image_dir = Path(__file__).parent.parent/ "images"
+    image_path = str(image_dir / image_name)
+
+    screen = turtle.getscreen()
+    screen.addshape(image_path)
+    turtle.shape(image_path)
+
+screen = turtle.Screen()
+screen.setup(width=600, height=600)
+
+t = turtle.Turtle()
+
+set_turtle_image(t, "leaguebot_bot.gif")
+
+turtle.exitonclick()  

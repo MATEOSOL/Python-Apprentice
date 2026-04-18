@@ -14,4 +14,4 @@ t2.shape("turtle")
 
 for i in range(-200, 200):
     t1.goto(i,i)
-    t2.goto(i,-i)
+    t2.goto(i,-i) 

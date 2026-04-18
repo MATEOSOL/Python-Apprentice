@@ -3,7 +3,7 @@
 
 
 import turtle
-turtle.setup(600,600,0
+turtle.setup(600,600,0,0)
 tina.shape("turtle")
 
 side = 10
